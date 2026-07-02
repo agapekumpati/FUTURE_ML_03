@@ -1,0 +1,13 @@
+Job Title: Data Scientist
+
+Required Skills:
+Python
+SQL
+Machine Learning
+Pandas
+NumPy
+Scikit-learn
+Data Analysis
+Communication
+Leadership
+Problem Solving
